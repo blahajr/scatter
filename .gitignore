@@ -1,0 +1,6 @@
+/build/
+/scatter-patcher.exe
+*.obj
+*.pdb
+__pycache__/
+
